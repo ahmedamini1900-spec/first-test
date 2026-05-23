@@ -1,0 +1,7 @@
+{
+  "name": "relay-server",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
